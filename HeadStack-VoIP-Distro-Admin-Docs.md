@@ -1,6 +1,6 @@
-|<p></p>|
+|<p>![Aspose Words d6589046-a23d-497f-bc1f-009803706cc9 011](https://user-images.githubusercontent.com/105766933/169787022-760b5827-4ae5-4355-bbf3-669ba10ae156.png)</p>|
 | :- |
-|<p>**HEADSTACK VOIP DISTRO ТЕХНИЧЕСКАЯ ДОКУМЕНТАЦИЯ**</p>|
+|<p>**HeadStack VoIP Distro Technical Doc**</p>|
 |<p>tel: +79856635077</p><p>
 email: team@headstack.ru</p><p>
 web: https://headstack.ru</p><p>![](Aspose.Words.e06f720e-1f38-44a6-a39e-7ec536252767.006.png)![](Aspose.Words.e06f720e-1f38-44a6-a39e-7ec536252767.007.png)</p>|
